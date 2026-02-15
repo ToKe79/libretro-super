@@ -138,6 +138,7 @@ include_core_fmsx
 include_core_fsuae
 include_core_puae
 include_core_puae2021
+include_core_amiberry
 
 # --- Saturn cores ---
 include_core_mednafen_saturn

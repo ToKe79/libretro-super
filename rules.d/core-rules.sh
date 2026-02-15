@@ -1896,6 +1896,15 @@ include_core_amiarcadia() {
 libretro_amiarcadia_name="AmiArcadia"
 libretro_amiarcadia_git_url="https://github.com/warmenhoven/amiarcadia"
 
+include_core_amiberry() {
+	register_module core "amiberry"
+}
+libretro_amiberry_name="amiberry"
+libretro_amiberry_git_url="https://github.com/BlitterStudio/amiberry.git"
+libretro_amiberry_git_submodules="yes"
+libretro_amiberry_core_build_subdir="libretro"
+libretro_amiberry_post_fetch_cmd="git checkout libretro-core"
+
 
 
 # CORE RULE VARIABLES
